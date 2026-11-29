@@ -172,7 +172,7 @@ output.elasticsearch:
   ssl.certificate_authorities: ["/etc/filebeat/certs/elasticsearch_ca.crt"]
   
   # Authentication credentials - either API key or username/password.
-  api_key: "rp3YKKIB90ekjQ3y-Viy:8dxFDcUP77KFV6b6OlQFUA"
+  api_key: "************************"
   #username: "elastic"
   #password: "changeme"
 
