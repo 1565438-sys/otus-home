@@ -1,0 +1,5 @@
+- type: log
+  enabled: true
+  paths:
+    - /var/log/php*-fpm.log
+  tags: ["php-fpm", "error"]
